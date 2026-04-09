@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <div>
+        <div class="sidebar-brand">
+          <h2>UCRS</h2>
+          <p>Student Panel</p>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="#" class="nav-link active">Dashboard</a>
+          <a href="#">Courses</a>
+          <a href="#">Grades</a>
+          <a href="#">Notifications</a>
+          <a href="#">Timetable</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <button class="logout-btn">Logout</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1>Student Dashboard</h1>
+          <p>Welcome back, Student</p>
+        </div>
+        <div class="topbar-right">
+          <span class="notification-badge">3</span>
+          <div class="user-pill">Student</div>
+        </div>
+      </header>
+
+      <section class="summary-grid">
+        <div class="summary-card">
+          <h3>Registered Courses</h3>
+          <p>5</p>
+        </div>
+        <div class="summary-card">
+          <h3>Completed Courses</h3>
+          <p>8</p>
+        </div>
+        <div class="summary-card">
+          <h3>Average Grade</h3>
+          <p>B+</p>
+        </div>
+        <div class="summary-card">
+          <h3>Next Class</h3>
+          <p>10:00 AM</p>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <div class="panel large-panel">
+          <div class="panel-header">
+            <h2>My Courses</h2>
+          </div>
+          <p>This section will show registered courses, lecturers, grades, and schedules.</p>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Notifications</h2>
+          </div>
+          <p>Upcoming class reminders and registration alerts will appear here.</p>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Quick Actions</h2>
+          </div>
+          <p>Register course, drop course, and view timetable actions will appear here.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+:root {
+  --primary: #0A2342;
+  --secondary: #1D4E89;
+  --soft-blue: #DCEAF7;
+  --white: #FFFFFF;
+  --bg-light: #F5F7FB;
+  --text-dark: #1F2937;
+  --text-muted: #6B7280;
+  --success: #2E8B57;
+  --warning: #F4A261;
+  --danger: #D9534F;
+  --shadow: 0 10px 30px rgba(10, 35, 66, 0.08);
+  --radius: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg-light);
+  color: var(--text-dark);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+input {
+  outline: none;
+}
+
+.panel,
+.summary-card,
+.login-card,
+.highlight-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}

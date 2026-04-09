@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lecturer Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <div>
+        <div class="sidebar-brand">
+          <h2>UCRS</h2>
+          <p>Lecturer Panel</p>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="#" class="nav-link active">Dashboard</a>
+          <a href="#">My Courses</a>
+          <a href="#">Students</a>
+          <a href="#">Grades</a>
+          <a href="#">Timetable</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <button class="logout-btn">Logout</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1>Lecturer Dashboard</h1>
+          <p>Welcome back, Lecturer</p>
+        </div>
+        <div class="topbar-right">
+          <span class="notification-badge">2</span>
+          <div class="user-pill">Lecturer</div>
+        </div>
+      </header>
+
+      <section class="summary-grid">
+        <div class="summary-card">
+          <h3>Assigned Courses</h3>
+          <p>4</p>
+        </div>
+        <div class="summary-card">
+          <h3>Total Students</h3>
+          <p>126</p>
+        </div>
+        <div class="summary-card">
+          <h3>Pending Grades</h3>
+          <p>12</p>
+        </div>
+        <div class="summary-card">
+          <h3>Next Lecture</h3>
+          <p>2:00 PM</p>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <div class="panel large-panel">
+          <div class="panel-header">
+            <h2>Teaching Overview</h2>
+          </div>
+          <p>This section will show assigned courses, student lists, and grade management tools.</p>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Notifications</h2>
+          </div>
+          <p>Upcoming lecture reminders and academic alerts will appear here.</p>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Other Lecturers</h2>
+          </div>
+          <p>This section will show other lecturers and their course schedules.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

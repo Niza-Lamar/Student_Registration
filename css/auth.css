@@ -1,0 +1,176 @@
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+}
+
+.auth-left {
+  background: linear-gradient(135deg, #0A2342, #1D4E89);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.brand-box {
+  max-width: 560px;
+}
+
+.brand-box h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.brand-box p {
+  font-size: 1rem;
+  line-height: 1.7;
+  opacity: 0.95;
+  margin-bottom: 30px;
+}
+
+.feature-highlights {
+  display: grid;
+  gap: 18px;
+}
+
+.highlight-card {
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: none;
+}
+
+.highlight-card h3 {
+  margin-bottom: 8px;
+  font-size: 1.05rem;
+}
+
+.highlight-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.auth-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background: var(--bg-light);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 35px;
+}
+
+.login-header h2 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  color: var(--primary);
+}
+
+.login-header p {
+  color: var(--text-muted);
+  margin-bottom: 25px;
+}
+
+.role-selector {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.role-btn {
+  border: none;
+  background: #e8eef6;
+  color: var(--primary);
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.role-btn.active,
+.role-btn:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.form-group input {
+  padding: 14px 15px;
+  border: 1px solid #d6deea;
+  border-radius: 12px;
+  background: white;
+}
+
+.form-group input:focus {
+  border-color: var(--secondary);
+}
+
+.form-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.95rem;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.forgot-link {
+  color: var(--secondary);
+  font-weight: 600;
+}
+
+.login-btn {
+  border: none;
+  background: var(--primary);
+  color: white;
+  padding: 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  background: var(--secondary);
+}
+
+.demo-users {
+  margin-top: 25px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.demo-users h4 {
+  color: var(--primary);
+  margin-bottom: 8px;
+}
