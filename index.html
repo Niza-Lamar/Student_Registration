@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cavendish University Zambia - Student Registration System</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-left">
+      <div class="brand-box">
+        <h1>Cavendish University Zambia</h1>
+        <h2 class="system-title">Student Registration System</h2>
+
+        <p>
+          A modern academic platform for students, lecturers, and administrators
+          to manage course registration, schedules, grades, and notifications.
+        </p>
+
+        <div class="feature-highlights">
+          <div class="highlight-card">
+            <h3>Smart Registration</h3>
+            <p>Register and manage courses through a clean and simple workflow.</p>
+          </div>
+          <div class="highlight-card">
+            <h3>Role-Based Access</h3>
+            <p>Student, Lecturer, and Admin dashboards tailored for each role.</p>
+          </div>
+          <div class="highlight-card">
+            <h3>Timetable & Alerts</h3>
+            <p>Stay updated with schedules, grades, and upcoming class reminders.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-right">
+      <div class="login-card">
+        <div class="login-header">
+          <h2>Welcome Back</h2>
+          <p>Please select your role and sign in</p>
+        </div>
+
+        <div class="role-selector">
+          <button class="role-btn active" type="button" data-role="student">Student</button>
+          <button class="role-btn" type="button" data-role="lecturer">Lecturer</button>
+          <button class="role-btn" type="button" data-role="admin">Admin</button>
+        </div>
+
+        <form class="login-form" id="loginForm">
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter your username" />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your password" />
+          </div>
+
+          <div class="form-options">
+            <label class="remember-me">
+              <input type="checkbox" />
+              <span>Remember me</span>
+            </label>
+            <a href="#" class="forgot-link">Forgot password?</a>
+          </div>
+
+          <div class="error-message" id="loginError"></div>
+
+          <button type="submit" class="login-btn">Sign In</button>
+        </form>
+
+        <div class="demo-users">
+          <h4>Demo Accounts</h4>
+          <p><strong>Student:</strong> student1 / 1234</p>
+          <p><strong>Lecturer:</strong> lecturer1 / 1234</p>
+          <p><strong>Admin:</strong> admin1 / 1234</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

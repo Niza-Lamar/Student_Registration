@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard - Cavendish University Zambia</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <div>
+        <div class="sidebar-brand">
+          <h2>CUZ</h2>
+          <p>Cavendish University Zambia</p>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="#" class="nav-link active">Dashboard</a>
+          <a href="#">Users</a>
+          <a href="#">Courses</a>
+          <a href="#">Assignments</a>
+          <a href="#">Notifications</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <button class="logout-btn" id="logoutBtn">Logout</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1>Admin Dashboard</h1>
+          <p id="welcomeMessage">Welcome back, Administrator</p>
+        </div>
+        <div class="topbar-right">
+          <span class="notification-badge">5</span>
+          <div class="user-pill" id="userRoleDisplay">Admin</div>
+        </div>
+      </header>
+
+      <section class="summary-grid">
+        <div class="summary-card">
+          <h3>Total Students</h3>
+          <p>480</p>
+        </div>
+        <div class="summary-card">
+          <h3>Total Lecturers</h3>
+          <p>35</p>
+        </div>
+        <div class="summary-card">
+          <h3>Total Courses</h3>
+          <p>62</p>
+        </div>
+        <div class="summary-card">
+          <h3>Active Notifications</h3>
+          <p>9</p>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <div class="panel large-panel">
+          <div class="panel-header">
+            <h2>System Overview</h2>
+          </div>
+          <p>This section will show user records, course management, and lecturer assignments.</p>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Recent Activity</h2>
+          </div>
+          <p>System activity and management updates will appear here.</p>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Quick Controls</h2>
+          </div>
+          <p>Add users, manage courses, and assign lecturers from this section.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
